@@ -1,1 +1,12 @@
+CLINIC APPOINTMENT BOOKING SYSTEM
 
+Doctor Availability Module
+
+Features:
+1. View available doctors.
+2. Check doctor specialization.
+3. View available appointment dates.
+4. Check available time slots.
+5. Book appointments with doctors.
+
+Status: Development in Progress
